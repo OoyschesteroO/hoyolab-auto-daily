@@ -1,8 +1,8 @@
 name: Daily check in
 
 on:
-  schedule:
-    - cron: "1 16 * * *" # scheduled at 00:01 (UTC+8) everyday
+  # schedule:
+  #   - cron: "1 16 * * *" # scheduled at 00:01 (UTC+8) everyday
   workflow_dispatch:
 
 permissions: {}
